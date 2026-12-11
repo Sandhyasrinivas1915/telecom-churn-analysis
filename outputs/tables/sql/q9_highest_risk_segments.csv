@@ -1,0 +1,9 @@
+risk_rank,contract_type,internet_service,tech_support,customers,churn_rate_pct,monthly_revenue
+1,Month-to-month,Fiber optic,False,1796,57.52,153546.65
+2,Month-to-month,Fiber optic,True,332,38.86,31634.45
+3,Month-to-month,DSL,False,884,35.86,41987.6
+4,Month-to-month,DSL,True,339,22.71,19430.85
+5,One year,Fiber optic,True,226,20.35,23075.45
+6,Month-to-month,No,False,524,18.89,10694.6
+7,One year,Fiber optic,False,313,18.53,30166.7
+8,One year,DSL,False,244,9.84,14024.55

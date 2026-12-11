@@ -1,0 +1,41 @@
+// =====================================================================================
+// Power BI measures for the Telecom Churn dashboard
+// Table name assumed: Customers  (loaded from dashboard/data/customer_dashboard_data.csv)
+// Create each as a "New measure" in the Customers table. Suggested formats are in comments.
+// =====================================================================================
+
+Total Customers = COUNTROWS ( Customers )                                              // Whole number, thousands separator
+
+Churned Customers =
+CALCULATE ( COUNTROWS ( Customers ), Customers[ChurnFlag] = 1 )                        // Whole number
+
+Retained Customers =
+CALCULATE ( COUNTROWS ( Customers ), Customers[ChurnFlag] = 0 )                        // Whole number
+
+Churn Rate % = DIVIDE ( [Churned Customers], [Total Customers] )                       // Percentage, 2 decimals
+
+Avg Monthly Charges = AVERAGE ( Customers[MonthlyCharges] )                            // Currency, 2 decimals
+
+// Recurring monthly revenue already lost (monthly charges of churned customers)
+Monthly Revenue Lost =
+CALCULATE ( SUM ( Customers[MonthlyCharges] ), Customers[ChurnFlag] = 1 )              // Currency, 0 decimals
+
+// Expected monthly revenue still to be lost: sum of (churn probability x monthly charge) for ACTIVE customers
+Revenue at Risk = SUM ( Customers[ActiveRevenueAtRisk] )                               // Currency, 0 decimals
+
+Active High-Risk Customers =
+CALCULATE ( COUNTROWS ( Customers ), Customers[RiskTier] = "High", Customers[ChurnFlag] = 0 )
+
+Active High-Risk Monthly Revenue =
+CALCULATE ( SUM ( Customers[MonthlyCharges] ), Customers[RiskTier] = "High", Customers[ChurnFlag] = 0 )
+
+High-Risk Share % =
+DIVIDE ( CALCULATE ( COUNTROWS ( Customers ), Customers[RiskTier] = "High" ), [Total Customers] )
+
+// How far a slice sits above/below the company-wide churn rate (use in tooltips / conditional formatting)
+Churn Rate vs Overall (pp) =
+( [Churn Rate %] - CALCULATE ( [Churn Rate %], ALL ( Customers ) ) ) * 100
+
+// Optional: dynamic card title that reacts to slicers
+Selection Title =
+"Churn rate for current selection: " & FORMAT ( [Churn Rate %], "0.0%" ) & " (" & FORMAT ( [Total Customers], "#,0" ) & " customers)"

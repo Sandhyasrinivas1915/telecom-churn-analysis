@@ -1,0 +1,240 @@
+{
+  "split": {
+    "train_rows": 5634,
+    "test_rows": 1409,
+    "train_churn_rate": 26.54,
+    "test_churn_rate": 26.54
+  },
+  "baseline_accuracy_test": 0.7346,
+  "selected_model": "Random Forest",
+  "best_params": {
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20
+  },
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc_train": 0.8462,
+      "accuracy": 0.7395,
+      "precision": 0.506,
+      "recall": 0.7834,
+      "f1": 0.6149,
+      "roc_auc": 0.841,
+      "pr_auc": 0.6285
+    },
+    {
+      "model": "Decision Tree",
+      "cv_roc_auc_train": 0.8312,
+      "accuracy": 0.7559,
+      "precision": 0.5266,
+      "recall": 0.7941,
+      "f1": 0.6333,
+      "roc_auc": 0.8362,
+      "pr_auc": 0.6207
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc_train": 0.8486,
+      "accuracy": 0.7587,
+      "precision": 0.5304,
+      "recall": 0.7941,
+      "f1": 0.636,
+      "roc_auc": 0.8464,
+      "pr_auc": 0.6557
+    }
+  ],
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        749,
+        286
+      ],
+      [
+        81,
+        293
+      ]
+    ],
+    "Decision Tree": [
+      [
+        768,
+        267
+      ],
+      [
+        77,
+        297
+      ]
+    ],
+    "Random Forest": [
+      [
+        772,
+        263
+      ],
+      [
+        77,
+        297
+      ]
+    ]
+  },
+  "oof_auc_calibrated": 0.8471,
+  "tier_oof": [
+    {
+      "risk_tier": "Low",
+      "customers": 4170,
+      "churned": 371,
+      "observed_churn_rate": 0.089,
+      "avg_predicted_prob": 0.0852,
+      "avg_monthly_charge": 58.0212,
+      "monthly_revenue": 241948.3
+    },
+    {
+      "risk_tier": "Medium",
+      "customers": 1226,
+      "churned": 439,
+      "observed_churn_rate": 0.3581,
+      "avg_predicted_prob": 0.3652,
+      "avg_monthly_charge": 69.7995,
+      "monthly_revenue": 85574.2
+    },
+    {
+      "risk_tier": "High",
+      "customers": 1647,
+      "churned": 1059,
+      "observed_churn_rate": 0.643,
+      "avg_predicted_prob": 0.6486,
+      "avg_monthly_charge": 78.0778,
+      "monthly_revenue": 128594.1
+    }
+  ],
+  "tier_test": [
+    {
+      "tier": "Low",
+      "customers": 832,
+      "churned": 72,
+      "observed_churn_rate": 0.0865
+    },
+    {
+      "tier": "Medium",
+      "customers": 253,
+      "churned": 90,
+      "observed_churn_rate": 0.3557
+    },
+    {
+      "tier": "High",
+      "customers": 324,
+      "churned": 212,
+      "observed_churn_rate": 0.6543
+    }
+  ],
+  "thresholds": {
+    "low": 0.25,
+    "high": 0.5
+  },
+  "permutation_top": [
+    {
+      "feature": "Contract",
+      "auc_drop": 0.0904,
+      "std": 0.0081
+    },
+    {
+      "feature": "InternetService",
+      "auc_drop": 0.0398,
+      "std": 0.0066
+    },
+    {
+      "feature": "tenure",
+      "auc_drop": 0.0315,
+      "std": 0.0038
+    },
+    {
+      "feature": "TotalCharges",
+      "auc_drop": 0.013,
+      "std": 0.0016
+    },
+    {
+      "feature": "MonthlyCharges",
+      "auc_drop": 0.0055,
+      "std": 0.0031
+    },
+    {
+      "feature": "PaymentMethod",
+      "auc_drop": 0.0035,
+      "std": 0.0014
+    },
+    {
+      "feature": "PaperlessBilling",
+      "auc_drop": 0.0012,
+      "std": 0.001
+    },
+    {
+      "feature": "PhoneService",
+      "auc_drop": 0.0012,
+      "std": 0.0003
+    },
+    {
+      "feature": "OnlineSecurity",
+      "auc_drop": 0.0006,
+      "std": 0.0009
+    },
+    {
+      "feature": "TechSupport",
+      "auc_drop": 0.0006,
+      "std": 0.0007
+    }
+  ],
+  "lr_top_coef": [
+    {
+      "feature": "InternetService_No",
+      "coef": -2.687,
+      "odds_ratio": 0.068
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "coef": 1.905,
+      "odds_ratio": 6.72
+    },
+    {
+      "feature": "MonthlyCharges",
+      "coef": -1.813,
+      "odds_ratio": 0.163
+    },
+    {
+      "feature": "tenure",
+      "coef": -1.184,
+      "odds_ratio": 0.306
+    },
+    {
+      "feature": "Contract_Two year",
+      "coef": -1.104,
+      "odds_ratio": 0.332
+    },
+    {
+      "feature": "NumAddOnServices",
+      "coef": 0.828,
+      "odds_ratio": 2.29
+    },
+    {
+      "feature": "PhoneService_Yes",
+      "coef": 0.662,
+      "odds_ratio": 1.94
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "coef": -0.572,
+      "odds_ratio": 0.565
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "coef": 0.535,
+      "odds_ratio": 1.707
+    },
+    {
+      "feature": "TotalCharges",
+      "coef": 0.521,
+      "odds_ratio": 1.683
+    }
+  ],
+  "revenue_at_risk_total": 138471.37,
+  "revenue_at_risk_high": 83976.18,
+  "monthly_revenue_total": 456116.6
+}

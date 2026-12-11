@@ -1,0 +1,16 @@
+customer_id,contract_type,internet_service,monthly_charges,tenure_months,churned,risk_tier
+7569-NMZYQ,Two year,Fiber optic,118.75,72,False,Low
+8984-HPEMB,Two year,Fiber optic,118.65,71,False,Low
+5734-EJKXG,One year,Fiber optic,118.6,61,False,Low
+5989-AXPUC,Two year,Fiber optic,118.6,68,False,Low
+8199-ZLLSA,One year,Fiber optic,118.35,67,True,Low
+9924-JPRMC,Two year,Fiber optic,118.2,72,False,Low
+2889-FPWRM,One year,Fiber optic,117.8,72,True,Low
+3810-DVDQQ,Two year,Fiber optic,117.6,72,False,Low
+9739-JLPQJ,Two year,Fiber optic,117.5,72,False,Low
+2302-ANTDP,Month-to-month,Fiber optic,117.45,48,True,Medium
+6904-JLBGY,Two year,Fiber optic,117.35,72,False,Low
+4282-MSACW,One year,Fiber optic,117.2,68,False,Low
+6650-BWFRT,Two year,Fiber optic,117.15,72,False,Low
+9788-HNGUT,Two year,Fiber optic,116.95,72,False,Low
+1488-PBLJN,Two year,Fiber optic,116.85,72,False,Low

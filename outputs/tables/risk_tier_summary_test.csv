@@ -1,0 +1,4 @@
+tier,customers,churned,observed_churn_rate
+Low,832,72,0.0865
+Medium,253,90,0.3557
+High,324,212,0.6543

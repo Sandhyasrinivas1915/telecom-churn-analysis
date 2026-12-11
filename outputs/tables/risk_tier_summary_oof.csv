@@ -1,0 +1,4 @@
+risk_tier,customers,churned,observed_churn_rate,avg_predicted_prob,avg_monthly_charge,monthly_revenue
+Low,4170,371,0.089,0.0852,58.0212,241948.3
+Medium,1226,439,0.3581,0.3652,69.7995,85574.2
+High,1647,1059,0.643,0.6486,78.0778,128594.1

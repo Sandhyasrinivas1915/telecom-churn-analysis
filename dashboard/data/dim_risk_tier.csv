@@ -1,0 +1,4 @@
+RiskTier,RiskTierSort,Definition
+Low,1,Probability < 0.25
+Medium,2,0.25 <= Probability < 0.50
+High,3,Probability >= 0.50

@@ -1,0 +1,16 @@
+{
+  "total_customers": 7043,
+  "churned_customers": 1869,
+  "retained_customers": 5174,
+  "churn_rate_pct": 26.54,
+  "avg_monthly_charges": 64.76,
+  "monthly_revenue_lost_to_churn": 139130.85,
+  "revenue_at_risk_active_expected": 67467.03,
+  "active_high_risk_customers": 588,
+  "active_high_risk_monthly_revenue": 44920.3,
+  "customers_by_tier": {
+    "Low": 4170,
+    "Medium": 1226,
+    "High": 1647
+  }
+}

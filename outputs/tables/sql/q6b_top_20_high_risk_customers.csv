@@ -1,0 +1,21 @@
+customer_id,contract_type,internet_service,payment_method,tenure_months,monthly_charges,churn_probability,revenue_at_risk
+6734-GMPVK,Month-to-month,Fiber optic,Electronic check,5,105.3,0.728,76.67
+3292-PBZEJ,Month-to-month,Fiber optic,Electronic check,11,111.4,0.687,76.48
+9094-AZPHK,Month-to-month,Fiber optic,Electronic check,15,100.15,0.762,76.3
+5150-ITWWB,Month-to-month,Fiber optic,Electronic check,3,94.85,0.795,75.42
+7145-FEJWU,Month-to-month,Fiber optic,Electronic check,12,105.3,0.71,74.74
+5956-YHHRX,Month-to-month,Fiber optic,Electronic check,21,104.35,0.711,74.22
+5760-IFJOZ,Month-to-month,Fiber optic,Mailed check,3,107.95,0.673,72.69
+9290-SHCMB,Month-to-month,Fiber optic,Electronic check,13,96.85,0.75,72.61
+2081-VEYEH,Month-to-month,Fiber optic,Electronic check,3,107.95,0.671,72.42
+7577-SWIFR,Month-to-month,Fiber optic,Electronic check,1,89.25,0.81,72.27
+4445-ZJNMU,Month-to-month,Fiber optic,Credit card (automatic),9,99.3,0.725,72.03
+4298-OYIFC,Month-to-month,Fiber optic,Electronic check,15,103.45,0.696,71.97
+1960-UYCNN,Month-to-month,Fiber optic,Electronic check,10,95.25,0.756,71.96
+8161-QYMTT,Month-to-month,Fiber optic,Electronic check,7,94.1,0.763,71.75
+3320-VEOYC,Month-to-month,Fiber optic,Electronic check,14,95.6,0.748,71.55
+4273-MBHYA,Month-to-month,Fiber optic,Electronic check,1,89.35,0.8,71.51
+6350-XFYGW,Month-to-month,Fiber optic,Electronic check,4,94.75,0.754,71.48
+1393-IMKZG,Month-to-month,Fiber optic,Electronic check,1,95.85,0.745,71.41
+0365-BZUWY,Month-to-month,Fiber optic,Electronic check,17,102.55,0.692,70.92
+0916-QOFDP,Month-to-month,Fiber optic,Electronic check,14,95.8,0.74,70.85

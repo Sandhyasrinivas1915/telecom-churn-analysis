@@ -1,0 +1,18 @@
+segment,feature,value,customers,churn_rate_pct
+Month-to-month only,PaymentMethod,Bank transfer (automatic),589,34.13
+Month-to-month only,PaymentMethod,Credit card (automatic),543,32.78
+Month-to-month only,PaymentMethod,Electronic check,1850,53.73
+Month-to-month only,PaymentMethod,Mailed check,893,31.58
+Month-to-month only,InternetService,DSL,1223,32.22
+Month-to-month only,InternetService,Fiber optic,2128,54.61
+Month-to-month only,InternetService,No,524,18.89
+Month-to-month only,SeniorCitizen,No,3068,39.57
+Month-to-month only,SeniorCitizen,Yes,807,54.65
+Month-to-month only,TechSupport,No,3204,45.22
+Month-to-month only,TechSupport,Yes,671,30.7
+Month-to-month only,OnlineSecurity,No,3155,45.71
+Month-to-month only,OnlineSecurity,Yes,720,29.58
+Month-to-month only,Dependents,No,3086,45.24
+Month-to-month only,Dependents,Yes,789,32.83
+Month-to-month only,PaperlessBilling,No,1289,31.5
+Month-to-month only,PaperlessBilling,Yes,2586,48.3

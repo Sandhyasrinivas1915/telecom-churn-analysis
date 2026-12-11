@@ -1,0 +1,5 @@
+Household,customers,churned,churn_rate_pct
+"Single, no dependents",3280,1123,34.24
+Partner only,1653,420,25.41
+Dependents only,361,77,21.33
+Partner + dependents,1749,249,14.24

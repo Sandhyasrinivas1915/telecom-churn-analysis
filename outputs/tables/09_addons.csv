@@ -1,0 +1,13 @@
+service,has_service,customers,churn_rate_pct
+OnlineSecurity,Yes,2019,14.61
+OnlineSecurity,No,3498,41.77
+OnlineBackup,Yes,2429,21.53
+OnlineBackup,No,3088,39.93
+DeviceProtection,Yes,2422,22.5
+DeviceProtection,No,3095,39.13
+TechSupport,Yes,2044,15.17
+TechSupport,No,3473,41.64
+StreamingTV,Yes,2707,30.07
+StreamingTV,No,2810,33.52
+StreamingMovies,Yes,2732,29.94
+StreamingMovies,No,2785,33.68

@@ -1,0 +1,4 @@
+risk_tier,customers,pct_of_customers,observed_churn_rate_pct,avg_predicted_prob_pct,monthly_revenue,expected_monthly_revenue_at_risk
+High,1647,23.4,64.3,64.86,128594.1,83976.18
+Medium,1226,17.4,35.81,36.52,85574.2,31529.03
+Low,4170,59.2,8.9,8.52,241948.3,22966.16

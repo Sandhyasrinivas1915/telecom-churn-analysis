@@ -1,0 +1,5 @@
+PaymentMethod,count,mean
+Bank transfer (automatic),955,0.0597
+Credit card (automatic),979,0.0552
+Electronic check,515,0.1495
+Mailed check,719,0.0362
